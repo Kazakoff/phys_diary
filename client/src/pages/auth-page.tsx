@@ -97,15 +97,6 @@ export default function AuthPage() {
               </form>
             </Form>
           </CardContent>
-
-          <CardFooter className="flex flex-col space-y-2">
-            <div className="text-sm text-center text-muted-foreground mt-2">
-              <p>
-                Стандартные пользователи для разработки:<br />
-                admin/admin123, teacher/teacher123, student/student123
-              </p>
-            </div>
-          </CardFooter>
         </Card>
       </div>
       
